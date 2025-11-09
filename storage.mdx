@@ -1,0 +1,113 @@
+---
+title: "Storage & Integrations"
+description: "SkieShare provides flexible storage options and seamless integrations to suit individual users, teams, and enterprise environments."
+---
+
+> This section explains how to connect cloud or local storage, configure storage settings, and integrate external services to optimize your file management workflow.
+
+---
+
+## **1. Overview**
+
+SkieShare supports multiple storage configurations, including **SkieShare Cloud**, **local drives**, and **third-party providers**.\
+Integrations allow teams to centralize data, automate workflows, and maintain high availability while keeping files secure and encrypted.
+
+---
+
+## **2. SkieShare Cloud**
+
+By default, all accounts use **SkieShare Cloud**, a globally distributed and encrypted storage system.
+
+**Key Features:**
+
+- End-to-end encryption (AES-256) for all files
+- Global CDN for fast file delivery
+- Automatic redundancy and backup
+- Versioning and file history tracking
+
+No configuration is required — simply upload files and start collaborating.
+
+---
+
+## **3. Local Drive & On-Premise Storage**
+
+For organizations or individuals preferring on-site storage:
+
+**Setup Steps:**
+
+1. Navigate to **Settings → Storage Providers → Local Drive Sync**
+2. Select the folder or device to sync
+3. Configure auto-sync frequency and conflict resolution settings
+4. Enable encryption and access controls
+
+This option allows teams to leverage SkieShare’s dashboard and AI features while keeping data entirely on-premise.
+
+---
+
+## **4. Third-Party Integrations**
+
+SkieShare integrates with popular cloud storage providers and enterprise solutions. Supported integrations include:
+
+| Provider                     | Features                                                                   |
+| :--------------------------- | :------------------------------------------------------------------------- |
+| **Amazon S3**                | Upload/download via SkieShare API, encrypted storage, and automated backup |
+| **Microsoft Azure**          | Enterprise-grade storage with regional compliance options                  |
+| **Google Drive / Workspace** | File synchronization, team sharing, and access control                     |
+| **Firebase Storage**         | Real-time uploads and cloud function triggers                              |
+
+**Integration Steps:**
+
+1. Go to **Settings → Storage Providers → Add Provider**
+2. Select your desired service and authenticate
+3. Configure folder paths, permissions, and auto-sync preferences
+4. Verify connection and start using external storage in SkieShare
+
+---
+
+## **5. API-Based Integrations**
+
+Developers can extend SkieShare’s storage capabilities using **API endpoints**:
+
+**Examples:**
+
+- Upload directly to connected cloud storage via `POST /api/files`
+- Retrieve analytics or AI insights using `/api/insights`
+- Configure automated backups and sync schedules programmatically
+
+> Dummy API endpoints are available for development. Production endpoints will be fully documented under **API Reference**.
+
+---
+
+## **6. Automation and Workflow Enhancements**
+
+Integrate SkieShare storage with automated workflows:
+
+- **Auto-tagging and categorization** using AI
+- **Scheduled backups** to multiple storage providers
+- **Event-driven actions** via API (e.g., alert when a new file is uploaded)
+- **Team-wide folder sync** for shared projects
+
+These integrations reduce manual work and ensure consistent data organization across teams.
+
+---
+
+## **7. Security Considerations**
+
+All storage integrations maintain SkieShare’s strict security standards:
+
+- End-to-end encryption for every file
+- MFA and RBAC for accessing external storage
+- Encrypted API credentials for third-party providers
+- Audit logs for all file transfers and sync actions
+
+> It is recommended to review access logs and enable link expiration for sensitive shared files when using third-party providers.
+
+---
+
+## **8. Best Practices**
+
+- Use **SkieShare Cloud** for global access and redundancy
+- Enable encryption and 2FA for all external integrations
+- Regularly verify sync settings for local or third-party storage
+- Use separate workspaces or folders for different projects
+- Enable AI insights to monitor duplicates and storage usage

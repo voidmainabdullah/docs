@@ -1,96 +1,78 @@
 ---
-title: "Windsurf setup"
-description: "Configure Windsurf for your documentation workflow"
+title: "AI Features in File Management and Organization"
+description: "Configure /doc for your sharing workflow"
 icon: "water"
 ---
 
-Configure Windsurf's Cascade AI assistant to help you write and maintain documentation. This guide shows how to set up Windsurf specifically for your Mintlify documentation workflow.
+# AI as a Management Tool
 
-## Prerequisites
+The **AI File Management** system in SkieShare introduces intelligent automation and real-time insights to simplify how users store, organize, and retrieve their files.\
+These capabilities are integrated directly into the dashboard and can operate either automatically or in user-supervised mode.
 
-- Windsurf editor installed
-- Access to your documentation repository
-
-## Workspace rules
-
-Create workspace rules that provide Windsurf with context about your documentation project and standards.
-
-Create `.windsurf/rules.md` in your project root:
-
-````markdown
-# Mintlify technical writing rule
-
-## Project context
-
-- This is a documentation project on the Mintlify platform
-- We use MDX files with YAML frontmatter  
-- Navigation is configured in `docs.json`
-- We follow technical writing best practices
-
-## Writing standards
-
-- Use second person ("you") for instructions
-- Write in active voice and present tense
-- Start procedures with prerequisites
-- Include expected outcomes for major steps
-- Use descriptive, keyword-rich headings
-- Keep sentences concise but informative
-
-## Required page structure
-
-Every page must start with frontmatter:
-
-```yaml
 ---
-title: "Clear, specific title"
-description: "Concise description for SEO and navigation"
+
+## 1. Smart File Categorization
+
+SkieShare uses AI models to automatically analyze uploaded files and assign them to appropriate categories such as **Documents**, **Media**, **Projects**, **Archives**, or **Confidential**.\
+The categorization process considers file content, type, and metadata to maintain an organized structure without manual effort.
+
+Developers and administrators can customize or override category mappings from **Settings → AI & Analytics**.
+
 ---
-```
 
-## Mintlify components
+## 2. Intelligent Search and Discovery
 
-### Callouts
+The AI-powered search engine goes beyond filename matching. It performs **semantic search** by understanding context, allowing users to locate files based on content, tags, or even related topics.\
+For example, a query like _“marketing proposal from June”_ will return all relevant documents created or modified in that timeframe, regardless of their filenames.
 
-- `<Note>` for helpful supplementary information
-- `<Warning>` for important cautions and breaking changes
-- `<Tip>` for best practices and expert advice  
-- `<Info>` for neutral contextual information
-- `<Check>` for success confirmations
+---
 
-### Code examples
+## 3. Duplicate and Redundancy Detection
 
-- When appropriate, include complete, runnable examples
-- Use `<CodeGroup>` for multiple language examples
-- Specify language tags on all code blocks
-- Include realistic data, not placeholders
-- Use `<RequestExample>` and `<ResponseExample>` for API docs
+AI continuously monitors storage to detect **duplicate, outdated, or redundant files**.\
+It identifies duplicates using hash comparison, metadata similarity, and contextual matching rather than simple name checks.\
+Users can review AI-flagged items in the **File Insights** panel and choose to merge, archive, or delete them.
 
-### Procedures
+---
 
-- Use `<Steps>` component for sequential instructions
-- Include verification steps with `<Check>` components when relevant
-- Break complex procedures into smaller steps
+## 4. Automated File Tagging
 
-### Content organization
+During upload, the AI system scans file metadata and content to apply relevant **tags** automatically.\
+These tags enhance discoverability and can be used for filtering, analytics, and collaborative sharing.\
+Tags can also be synchronized with team-wide taxonomies to ensure consistent organization standards.
 
-- Use `<Tabs>` for platform-specific content
-- Use `<Accordion>` for progressive disclosure
-- Use `<Card>` and `<CardGroup>` for highlighting content
-- Wrap images in `<Frame>` components with descriptive alt text
+---
 
-## API documentation requirements
+## 5. Predictive Storage Insights
 
-- Document all parameters with `<ParamField>` 
-- Show response structure with `<ResponseField>`
-- Include both success and error examples
-- Use `<Expandable>` for nested object properties
-- Always include authentication examples
+The platform’s predictive analytics engine forecasts **storage usage patterns**, providing early warnings when usage thresholds are likely to be reached.\
+It suggests cleanup actions, offloading options to external storage, or compression strategies to maintain optimal performance.
 
-## Quality standards
+---
 
-- Test all code examples before publishing
-- Use relative paths for internal links
-- Include alt text for all images
-- Ensure proper heading hierarchy (start with h2)
-- Check existing patterns for consistency
-````
+## 6. Content Sensitivity Analysis
+
+AI models evaluate file contents to detect potential **sensitive or confidential information** such as personal identifiers, financial data, or proprietary documents.\
+Administrators can configure policies to automatically restrict sharing or enforce additional encryption for high-risk files.
+
+---
+
+## 7. Adaptive Learning and Custom Rules
+
+Over time, SkieShare’s AI engine adapts to individual and organizational behavior.\
+It learns from user corrections—such as recategorizing or retagging files—and refines future predictions accordingly.\
+Developers can extend this functionality through **custom rule scripts** or by connecting external ML endpoints once APIs are fully enabled.
+
+---
+
+## 8. Dashboard Integration
+
+All AI-generated insights are displayed within the **AI File Insights Widget** on the dashboard.\
+The widget includes quick actions for reviewing suggestions, approving categorizations, and resolving detected issues in real time.\
+This ensures that users remain in control while benefiting from continuous background automation.
+
+<Info>
+  The AI-driven organization layer is a central part of SkieShare’s file management system.\
+  By combining automation with transparency and control, it allows users to maintain a clean, searchable, and secure file environment while reducing manual workload.\
+  As the platform evolves, additional AI models for visual recognition, document summarization, and activity forecasting will be introduced to further enhance the intelligence of SkieShare’s ecosystem.
+</Info>

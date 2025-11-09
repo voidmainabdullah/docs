@@ -1,94 +1,236 @@
 ---
-title: 'Development'
-description: 'Preview changes locally to update your docs'
+title: "Developer & API"
+description: "Preview changes locally to update your docs"
 ---
 
-<Info>
-  **Prerequisites**:
-  - Node.js version 19 or higher
-  - A docs repository with a `docs.json` file
-</Info>
+## API & DEVELOPMENT
 
-Follow these steps to install and run Mintlify on your operating system.
+This section provides an overview of how to develop, configure, and deploy **SkieShare** locally and in production environments.\
+While the API endpoints are currently in the development phase, you can use the provided **dummy APIs and mock data** to simulate functionality during testing.
 
-<Steps>
-<Step title="Install the Mintlify CLI">
+---
 
-```bash
-npm i -g mint
+## 1. Project Structure
+
+A standard SkieShare development environment is organized as follows:
+
 ```
-</Step>
-
-<Step title="Preview locally">
-
-Navigate to your docs directory where your `docs.json` file is located, and run the following command:
-
-```bash
-mint dev
-```
-
-A local preview of your documentation will be available at `http://localhost:3000`.
-
-</Step>
-</Steps>
-
-## Custom ports
-
-By default, Mintlify uses port 3000. You can customize the port Mintlify runs on by using the `--port` flag. For example, to run Mintlify on port 3333, use this command:
-
-```bash
-mint dev --port 3333
+skieshare/
+├── client/                 # Frontend (React / Next.js)
+│   ├── src/
+│   ├── components/
+│   ├── pages/
+│   └── styles/
+├── server/                 # Backend (Flask / Node.js)
+│   ├── app/
+│   ├── routes/
+│   ├── models/
+│   └── utils/
+├── public/                 # Static assets
+├── .env                    # Environment variables
+├── package.json
+└── README.md
 ```
 
-If you attempt to run Mintlify on a port that's already in use, it will use the next available port:
+You can adjust the directory layout as needed, depending on your preferred framework.
 
-```md
-Port 3000 is already in use. Trying 3001 instead.
+---
+
+## 2. Local Development Setup
+
+Follow these steps to set up the SkieShare development environment on your machine.
+
+### Clone the Repository
+
+```
+git clone https://github.com/your-username/skieshare.git
+cd skieshare
 ```
 
-## Mintlify versions
+### Install Dependencies
 
-Please note that each CLI release is associated with a specific version of Mintlify. If your local preview does not align with the production version, please update the CLI:
+If you’re using **Node.js** for the frontend:
 
-```bash
-npm mint update
+```
+npm install
 ```
 
-## Validating links
+Or for **Python/Flask** backend:
 
-The CLI can assist with validating links in your documentation. To identify any broken links, use the following command:
-
-```bash
-mint broken-links
+```
+pip install -r requirements.txt
 ```
 
-## Deployment
+### Run the Development Server
 
-If the deployment is successful, you should see the following:
+For frontend:
 
-<Frame>
-  <img src="/images/checks-passed.png" alt="Screenshot of a deployment confirmation message that says All checks have passed." style={{ borderRadius: '0.5rem' }} />
-</Frame>
+```
+npm run dev
+```
 
-## Code formatting
+For backend:
 
-We suggest using extensions on your IDE to recognize and format MDX. If you're a VSCode user, consider the [MDX VSCode extension](https://marketplace.visualstudio.com/items?itemName=unifiedjs.vscode-mdx) for syntax highlighting, and [Prettier](https://marketplace.visualstudio.com/items?itemName=esbenp.prettier-vscode) for code formatting.
+```
+python app.py
+```
 
-## Troubleshooting
+By default, the frontend runs on `http://localhost:3000` and the backend on `http://localhost:5000`.
 
-<AccordionGroup>
-  <Accordion title='Error: Could not load the "sharp" module using the darwin-arm64 runtime'>
+---
 
-    This may be due to an outdated version of node. Try the following:
-    1. Remove the currently-installed version of the CLI: `npm remove -g mint`
-    2. Upgrade to Node v19 or higher.
-    3. Reinstall the CLI: `npm i -g mint`
-  </Accordion>
+## 3. Environment Variables
 
-  <Accordion title="Issue: Encountering an unknown error">
-  
-    Solution: Go to the root of your device and delete the `~/.mintlify` folder. Then run `mint dev` again.
-  </Accordion>
-</AccordionGroup>
+Create a `.env` file in the project root to manage sensitive configuration details.\
+Below is a sample template (dummy values included):
 
-Curious about what changed in the latest CLI version? Check out the [CLI changelog](https://www.npmjs.com/package/mintlify?activeTab=versions).
+```
+# General
+APP_ENV=development
+PORT=5000
+
+# Security
+JWT_SECRET_KEY=dummy_secret_key_123
+ENCRYPTION_KEY=dummy_encryption_key_abc
+
+# Storage
+STORAGE_PATH=./uploads
+MAX_FILE_SIZE=50MB
+
+# Dummy API Endpoints
+API_BASE_URL=https://api.skieshare.dev/mock
+AI_SERVICE_URL=https://ai.skieshare.dev/mock
+```
+
+In production, these variables should be updated with actual keys and API URLs.
+
+---
+
+## 4. Dummy API Integration
+
+Until real endpoints are finalized, developers can use **mock APIs** to test dashboard functionalities such as file uploads, analytics, and user management.
+
+Example dummy responses are available under:
+
+```
+/server/mock/
+│
+├── uploads.json
+├── analytics.json
+└── users.json
+```
+
+Example dummy API (GET request):
+
+```
+fetch("https://api.skieshare.dev/mock/analytics")
+  .then((res) => res.json())
+  .then((data) => console.log(data));
+```
+
+These mock routes simulate:
+
+- File upload progress
+- AI categorization results
+- Transfer analytics data
+- Security alerts
+
+Once the official API endpoints are deployed, replace the mock URLs with live ones.
+
+---
+
+## 5. Building for Production
+
+When your development build is complete, generate a production-ready version of the app.
+
+For frontend:
+
+```
+npm run build
+```
+
+For backend:
+
+```
+gunicorn app:app --bind 0.0.0.0:8000
+```
+
+Ensure that:
+
+- Environment variables are switched from **development** to **production**
+- Debug mode is disabled
+- All static files are optimized and compressed
+
+---
+
+## 6. Deployment Options
+
+SkieShare supports multiple deployment strategies depending on your environment:
+
+| Platform             | Description                                                     |
+| :------------------- | :-------------------------------------------------------------- |
+| **Vercel / Netlify** | Ideal for frontend-only deployments or serverless architecture. |
+| **Render / Railway** | Supports full-stack deployment (frontend + backend).            |
+| **Docker**           | Suitable for containerized environments with custom scaling.    |
+| **Custom VPS**       | Deploy Flask/Node servers manually for complete control.        |
+
+### Example: Docker Deployment
+
+```
+docker build -t skieshare .
+docker run -d -p 8080:8000 skieshare
+```
+
+---
+
+## 7. Continuous Integration (Optional)
+
+To maintain version control and automated testing, integrate a CI/CD workflow using **GitHub Actions** or **GitLab CI**.
+
+Example configuration snippet:
+
+```
+name: SkieShare CI
+on: [push]
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v3
+      - name: Install Dependencies
+        run: npm install
+      - name: Run Tests
+        run: npm test
+      - name: Build Project
+        run: npm run build
+```
+
+---
+
+## 8. Future API Integration
+
+Once the production-ready APIs are deployed, the following services will replace the dummy endpoints:
+
+| Service             | Endpoint         | Description                             |
+| :------------------ | :--------------- | :-------------------------------------- |
+| File Management API | `/api/files`     | Upload, fetch, and delete user files    |
+| AI Insights API     | `/api/insights`  | Smart file categorization and analytics |
+| Auth Service        | `/api/auth`      | User registration and token management  |
+| Transfer Analytics  | `/api/analytics` | Tracks uploads, downloads, and history  |
+| Security Layer      | `/api/security`  | MFA, encryption keys, and permissions   |
+
+These will be documented under **Developer Docs → API Reference** once finalized.
+
+---
+
+## 9. Deployment Checklist
+
+Before deploying SkieShare to production, ensure the following:
+
+- All dummy APIs have been replaced with live endpoints
+- SSL/HTTPS is configured for secure connections
+- Environment variables are properly set
+- File upload limits are enforced
+- Logs and analytics are connected to the monitoring dashboard
+
+> The development and deployment workflow of **SkieShare** is designed to be modular, secure, and adaptable to evolving requirements. With dummy APIs and mock data currently in place, developers can freely experiment with interface components, integrations, and analytics flows without risk to production systems. As the platform transitions toward its full backend implementation, deployment pipelines and API integrations can be seamlessly updated with minimal structural changes. This foundation ensures that SkieShare remains scalable, developer-friendly, and ready for future expansion across both cloud and on-premise environments.

@@ -1,0 +1,138 @@
+---
+title: "Security & Compliance"
+description: "Security is at the core of SkieShare’s architecture.
+From encryption to access control, every layer of the system is designed to ensure confidentiality, integrity, and reliability of your data — whether stored, shared, or in transit."
+---
+
+> This section explains SkieShare’s security standards, encryption models, compliance practices, and how you can configure additional protections for your workspace.
+
+---
+
+## **1. Overview**
+
+SkieShare provides **enterprise-grade security** without sacrificing usability.\
+All user data — including uploaded files, metadata, and user credentials — is protected through **end-to-end encryption**, **multi-factor authentication**, and **zero-trust access control** mechanisms.
+
+---
+
+## **2. Data Encryption**
+
+Every file uploaded to SkieShare is encrypted automatically using **AES-256** encryption before storage.\
+This ensures that even SkieShare’s internal systems cannot read your data without authorization.
+
+| Encryption Type             | Purpose                                                                   |
+| :-------------------------- | :------------------------------------------------------------------------ |
+| **AES-256 (At Rest)**       | Protects stored files and metadata in databases or cloud storage.         |
+| **TLS 1.3 (In Transit)**    | Encrypts all data transmission between client, server, and API endpoints. |
+| **RSA-2048 (Key Exchange)** | Secures communication between services and clients.                       |
+
+Each shared link generates a **unique hash-based encryption key**, preventing unauthorized access even if the link is intercepted.
+
+---
+
+## **3. Authentication & Access Control**
+
+SkieShare uses **Multi-Factor Authentication (MFA)** and **Role-Based Access Control (RBAC)** to protect user accounts and organizational workspaces.
+
+**Authentication Options:**
+
+- Email & Password
+- Google / GitHub OAuth
+- API Key (for developers)
+- SSO (Enterprise Plan)
+
+**Access Control Features:**
+
+- Role hierarchy (Owner, Admin, Editor, Viewer)
+- Fine-grained folder or file-level permissions
+- Activity-based session timeouts
+- IP-based login restrictions (optional for enterprises)
+
+---
+
+## **4. Secure File Sharing**
+
+When you share files, SkieShare ensures **controlled visibility and limited-time access**.\
+You can configure the following options per shared link:
+
+- Password-protected downloads
+- Expiration time (hours, days, or custom duration)
+- One-time access links
+- Auto-expiration after first download
+- Custom domain for verified share links
+
+> <sup>All shared URLs are encoded with </sup>**<sup>non-reversible tokens</sup>**<sup> and </sup>**<sup>time-bound signatures</sup>**<sup>.</sup>
+
+---
+
+## **5. Compliance & Standards**
+
+SkieShare’s security policies are designed to align with modern data protection frameworks.
+
+| Compliance Standard         | Description                                                                     |
+| :-------------------------- | :------------------------------------------------------------------------------ |
+| **GDPR (EU)**               | Ensures protection of personal data and user privacy within the European Union. |
+| **CCPA (California)**       | Compliance with California Consumer Privacy Act requirements.                   |
+| **ISO/IEC 27001 (Planned)** | Information Security Management certification.                                  |
+| **SOC 2 (In Progress)**     | Trust service criteria for security, availability, and confidentiality.         |
+
+> Future updates will introduce compliance certificates and data region selection for enterprise clients.
+
+---
+
+## **6. AI Data Protection**
+
+AI-powered features such as **Smart Categorization** and **Duplicate Detection** are designed with **privacy-first principles**.\
+All AI processing occurs in secure environments, with anonymized metadata — never exposing actual file contents to third-party services.
+
+You can toggle AI analysis visibility under:\
+**Settings → AI & Privacy Controls**
+
+---
+
+## **7. Activity Monitoring & Audit Logs**
+
+Administrators can view detailed logs of every file operation, including:
+
+- Uploads, downloads, deletions
+- File sharing or permission changes
+- Login attempts and device access
+- API key usage
+
+Audit Logs can be exported in **CSV** or **JSON** format for compliance reviews or internal monitoring.
+
+---
+
+## **8. Incident Response & Backups**
+
+In case of system failure or breach attempt, SkieShare employs an **automated incident response framework**:
+
+- 24/7 monitoring and intrusion detection
+- Automatic failover with real-time replication
+- Encrypted data backups every 6 hours
+- Integrity validation before restoration
+
+Users are notified immediately if a critical security event affects their account.
+
+---
+
+## **9. Best Practices for Users**
+
+To maintain maximum protection:
+
+- Enable **2FA** for all users
+- Use **password-protected links** for external shares
+- Avoid reusing API keys across projects
+- Regularly review **Access Logs** and **Active Sessions**
+- Set **link expiry durations** for sensitive files
+
+---
+
+## **10. Future Enhancements**
+
+Planned upgrades for SkieShare’s security ecosystem include:
+
+- Hardware-based key encryption (HSM)
+- IP reputation-based login defense
+- Smart anomaly detection for file access patterns
+- Automated compliance auditing dashboard
