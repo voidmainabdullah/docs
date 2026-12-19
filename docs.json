@@ -1,13 +1,16 @@
 {
   "$schema": "https://mintlify.com/docs.json",
-  "theme": "mint",
-  "name": "Mint Starter Kit",
+  "theme": "sequoia",
+  "name": "zedue-docs",
   "colors": {
-    "primary": "#16A34A",
-    "light": "#07C983",
-    "dark": "#15803D"
+    "primary": "#F6790D",
+    "light": "#FAF7F5",
+    "dark": "#1C1C1C"
   },
-  "favicon": "/favicon.svg",
+  "favicon": {
+    "light": "/images/zedue_fav-icon.ico",
+    "dark": "/images/zedue_icon_512_for_dark_theme.png.png"
+  },
   "navigation": {
     "tabs": [
       {
@@ -73,20 +76,21 @@
     }
   },
   "logo": {
-    "light": "/logo/light.svg",
-    "dark": "/logo/dark.svg"
+    "light": "/images/zedue_logo_black.png",
+    "dark": "/images/zedue-logo-white.png",
+    "href": "https://www.zedue.com"
   },
   "navbar": {
     "links": [
       {
-        "label": "Support",
-        "href": "mailto:hi@mintlify.com"
+        "href": "https://help.zedue.com",
+        "label": "Instant Help? "
       }
     ],
     "primary": {
       "type": "button",
-      "label": "Dashboard",
-      "href": "https://dashboard.mintlify.com"
+      "label": "Console",
+      "href": "https://zedue.com"
     }
   },
   "contextual": {
@@ -103,9 +107,37 @@
   },
   "footer": {
     "socials": {
-      "x": "https://x.com/mintlify",
-      "github": "https://github.com/mintlify",
-      "linkedin": "https://linkedin.com/company/mintlify"
+      "x": "https://x.com/zeduehq",
+      "github": "https://github.com/zedue-tools-mcp",
+      "linkedin": "https://linkedin.com/company/zedue"
     }
+  },
+  "description": "Zedue Docs",
+  "background": {
+    "color": {
+      "light": "#F8F1F1"
+    }
+  },
+  "appearance": {
+    "strict": true
+  },
+  "fonts": {
+    "family": "Open Sans"
+  },
+  "banner": {
+    "content": "**Update Xv 1.2 is live.** Grab **50% off** all Integration packages — [Claim your discount →](/dashboard/app)",
+    "dismissible": true,
+    "type": "info"
+  },
+  "thumbnails": {
+    "appearance": "light",
+    "surface": "neutral",
+    "background": "/images/download(3).jpeg"
+  },
+  "interaction": {
+    "drilldown": true
+  },
+  "seo": {
+    "trailingSlash": true
   }
 }

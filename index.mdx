@@ -1,95 +1,744 @@
 ---
-title: "Introduction"
-description: "Welcome to Sendiverse, a secure file sharing and collaboration platform designed for creators, developers, and teams who value speed, privacy, and simplicity."
-sidebarTitle: "kdcdscd"
+title: "Getting Started"
+description: "Set up your Zedue workspace, create your first CRM with Genius, and learn how to organize your business data using MCP."
+sidebarTitle: "Onboarding"
+verification:
+  status: "verified"
+  by:
+    type: "user"
+    id: "69108cc0f81bbdf835b281b7"
+  at: "2026-12-19T21:37:08.217Z"
 ---
-
-# **SkieShare — Introduction**
-
-Welcome to **SkieShare**, a next-generation **secure file sharing and collaboration platform** designed for creators, developers, and teams who value **speed, privacy, and simplicity**.\
-Built with a **modern black & white Apple-inspired theme**, SkieShare combines **AI-driven file insights**, **real-time transfer analytics**, and **military-grade encryption** — all in one seamless dashboard.
-
----
-
-##  **What is SkieShare?**
-
-**SkieShare** is a futuristic file management and sharing system that lets users:
-
-- Upload, store, and share files instantly across the globe.
-- Analyze file usage, downloads, and transfer history.
-- Access **AI-powered insights** for smart file organization and security tracking.
-- Enjoy a **zero-distraction interface** optimized for performance and clarity.
-
-Every element of SkieShare is designed to feel effortless — **from drag-and-drop uploads** to **live analytics widgets** and **secure encryption overlays**.
 
 ---
 
-##  **Core Features**
+<img
+  src="/images/zedue-logo-white.png"
+  alt="Zedue Logo White"
+  title="Zedue Logo White"
+  style={{ width:"20%" }}
+/>
 
-| Category                  | Description                                                                                         |
-| :------------------------ | :-------------------------------------------------------------------------------------------------- |
-| **AI File Insights**      | Detect duplicate files, predict storage usage, and identify sensitive data automatically.           |
-| **Global Sharing Engine** | Securely send and receive files across continents with real-time delivery visualization.            |
-| **Transfer Analytics**    | Track uploads, downloads, and user activity using sleek, dynamic widgets.                           |
-| **Security Layer**        | AES-256 encryption, end-to-end transfer protection, and admin-level access control.                 |
-| **Smart Dashboard**       | A modular dashboard with widgets like “Recent Transfers”, “Storage Ring”, and “Active Connections”. |
+# Onboarding
+
+[_Zedue_](https://zedue.com) helps you build and manage a CRM that fits the way your business works. Organize your customers, sales, projects, and business information in one place. Connect your data, build reports, and automate repeat tasks as your business grows.
+
+You can build your CRM without writing code. Describe what you need, work with Genius, and review your configuration before applying changes.
+
+This guide will help you go from a new workspace to a working CRM, even if this is your first time using a CRM platform.
+
+## What you will learn
+
+By the end of this guide, you will know how to:
+
+1. Create and organize your workspace.
+2. Understand the main parts of Zedue.
+3. Create your first CRM with Genius.
+4. Configure modules, fields, and records.
+5. Connect information between modules.
+6. Configure field-level data flows.
+7. Add data and create useful views.
+8. Use Genius to understand and manage your CRM.
+9. Build dashboards and reports.
+10. Set up and test automations.
+11. Invite team members and manage access.
+12. Connect external applications.
+
+You do not need to complete everything at once. Start with the basics and expand your workspace when you need more.
+
+## 1. Create your account
+
+First, open Zedue and sign in.
+
+If you are new to Zedue:
+
+1. Open the Zedue website.
+2. Choose the available sign-up option.
+3. Enter the information requested.
+4. Complete any required verification.
+5. Sign in to your account.
+
+If you already have an account, simply sign in.
+
+Once you are logged in, open your existing workspace or create a new one.
+
+**Your result:** You have access to Zedue and are ready to set up your workspace.
+
+## 2. Set up your workspace
+
+A workspace is the main area where you organize your business operations.
+
+It holds your CRM projects, business information, team members, and workspace configurations.
+
+Create a workspace using a name that clearly identifies your business or team.
+
+Examples:
+
+- Acme Sales
+- Marketing Operations
+- Customer Management
+- Agency Operations
+
+Configure the basic workspace details requested by Zedue.
+
+Where available, review these settings:
+
+- Workspace name and description.
+- Time zone.
+- Currency.
+- Regional preferences.
+- Team members and permissions.
+
+Choose the correct time zone and currency before creating reports or working with business transactions. This helps keep dates, times, and financial values consistent.
+
+You can start with one workspace and organize different business processes as your requirements grow.
+
+**Your result:** Your workspace is created and ready for your first CRM.
+
+## 3. Understand how Zedue is organized
+
+Before building your CRM, it helps to understand the main concepts.
+
+| Term | Meaning | Example |
+| :-- | :-- | :-- |
+| Workspace | Your main business working area | Sales workspace |
+| CRM | Your system for managing business information | Sales CRM |
+| Module | A place to organize a type of information | Leads |
+| Field | An individual piece of information | Email Address |
+| Record | One entry inside a module | A single lead |
+| Relationship | A connection between records | Contact linked to Company |
+| Data flow | A rule that moves or updates field values | Paid Deal updates Customer Status |
+| Form | A structured way to enter information | Lead creation form |
+| View | A way to display records | Table or board |
+| Dashboard | A collection of business metrics | Sales overview |
+| Automation | A workflow that performs actions automatically | Assign a new lead |
+
+These parts work together.
+
+For example, your Leads module contains fields such as Name, Email, and Status. Each lead is a record. You can connect that record to a Company and use data flows to keep related information up to date.
+
+## 4. Create your first CRM with Genius
+
+You do not have to build your CRM one field at a time.
+
+Genius can help you plan and configure your CRM using natural language.
+
+Start by thinking about what your business needs to manage.
+
+For example, a sales team might need:
+
+- Leads to track potential customers.
+- Contacts to store customer details.
+- Companies to manage business accounts.
+- Deals to track sales opportunities.
+- Activities to manage calls, meetings, and follow-ups.
+
+Open Genius and describe your requirements.
+
+### Example: Create a sales CRM
+
+You can start with this request:
+
+```text
+Create a complete sales CRM for my business.
+
+I need these modules:
+
+1. Leads
+2. Contacts
+3. Companies
+4. Deals
+5. Sales Activities
+
+Create appropriate fields for each module.
+
+Include names, email addresses, phone numbers,
+statuses, owners, deal values, sources, and
+follow-up dates where relevant.
+
+Create relationships between the modules.
+
+Connect leads to companies, contacts to companies,
+and deals to their related contacts and companies.
+
+Create useful forms and table or board views.
+
+Configure appropriate field-level data flows
+where information needs to stay synchronized.
+
+Create a sales dashboard showing important metrics.
+
+Keep all automations disabled for now.
+
+Show me the complete proposed CRM structure,
+fields, relationships, forms, views, and data flows.
+
+Do not apply changes until I review and approve
+the proposed configuration.
+```
+
+This is a starting example. You should change the modules, fields, and requirements to match your business.
+
+For example, an agency might need Clients, Projects, Campaigns, Employees, Tasks, and Invoices instead of a traditional sales CRM.
+
+### Review the proposed configuration
+
+Before applying changes, review the proposed setup.
+
+Check that:
+
+- Every required module is included.
+- Each module contains the correct fields.
+- Field types match the information being stored.
+- Relationships connect the correct modules.
+- Data flow rules have the right source and destination.
+- Forms collect the required information.
+- Views support your team's daily work.
+- Dashboards show the metrics you actually need.
+- Automations remain disabled if you requested that.
+
+Ask Genius to correct anything that does not match your requirements.
+
+Once the proposal is correct, approve the changes using the available review and approval controls.
+
+**Your result:** Your first CRM is configured and ready for data.
+
+## 5. Configure your modules and fields
+
+Modules organize information into separate areas.
+
+For example, a sales CRM may contain Leads, Contacts, Companies, and Deals.
+
+Each module should contain the fields needed to manage its records.
+
+Consider a Leads module:
+
+| Field | Field type | Purpose |
+| :-- | :-- | :-- |
+| Full Name | Text | Lead's name |
+| Email | Email | Contact email |
+| Phone | Phone | Contact number |
+| Company | Relationship | Related company |
+| Lead Source | Selection | Where the lead came from |
+| Status | Selection | Current lead stage |
+| Owner | User or relationship | Assigned team member |
+| Follow-up Date | Date | Next follow-up |
+
+### Choose the right field types
+
+Use field types that match the information you want to store.
+
+- Text: Names, descriptions, and other written information.
+- Email: Email addresses.
+- Phone: Telephone numbers.
+- Number: Quantities and numerical values.
+- Currency: Financial amounts.
+- Date: Dates and deadlines.
+- Checkbox: True or false values.
+- Selection: Values chosen from a predefined list.
+- Relationship: Connections to records in other modules.
+
+The exact available field types depend on your Zedue configuration.
+
+### Keep your fields organized
+
+Use clear field names and avoid creating multiple fields for the same purpose.
+
+For example, do not create separate fields called `Customer Email`, `Email Address`, and `Email` when they all represent the same information.
+
+A well-organized module makes it easier to enter data, build reports, and configure relationships.
+
+## 6. Add or import your business data
+
+Once your modules and fields are ready, start adding records.
+
+You can enter information manually or use an available import feature.
+
+### Add records manually
+
+Open the required module and create a new record.
+
+For example, add a lead with:
+
+- Full Name
+- Email
+- Phone
+- Company
+- Lead Source
+- Status
+- Owner
+
+Save the record and check that the information appears in the correct fields.
+
+### Import existing data
+
+If data import is available in your workspace, you can use it to bring existing business information into Zedue.
+
+Before importing:
+
+1. Prepare your source file in a supported format.
+2. Check that your column names are clear.
+3. Remove unnecessary duplicate entries.
+4. Match each source column to the correct Zedue field.
+5. Review the import preview, if available.
+6. Confirm the import.
+7. Check the imported records.
+
+Do not import an entire business database without first testing a small sample.
+
+Verify that dates, numbers, email addresses, relationships, and other values have been imported correctly.
+
+**Your result:** Your CRM contains accurate and organized business data.
+
+## 7. Connect your records with relationships
+
+Relationships connect information across modules.
+
+They help you understand how different records belong together.
+
+For example:
+
+- A Lead belongs to a Company.
+- A Contact works for a Company.
+- A Deal is connected to a Contact.
+- A Deal belongs to a Company.
+- An Activity is associated with a Lead or Deal.
+
+Consider this example:
+
+| Module | Record | Connected record |
+| :-- | :-- | :-- |
+| Companies | Acme Ltd | — |
+| Contacts | Sarah Johnson | Acme Ltd |
+| Deals | Website Project | Sarah Johnson, Acme Ltd |
+| Activities | Follow-up Call | Website Project |
+
+With these relationships, you can open a company and understand its related contacts, opportunities, and activities.
+
+### Check your relationships
+
+When configuring a relationship, review:
+
+- Which module contains the original record.
+- Which module contains the related record.
+- Whether the relationship should allow one or multiple records.
+- Whether the relationship is optional or required.
+- Whether users have permission to access the related information.
+
+Use relationships instead of unnecessarily copying the same business information into several modules.
+
+**Your result:** Your records are connected and easier to navigate.
+
+## 8. Configure field-level data flows
+
+Relationships connect records. Data flows control how information moves between fields.
+
+This distinction is important.
+
+For example, connecting a Deal to a Customer does not automatically mean that changing the Deal status will update the Customer status.
+
+You need to configure the appropriate data flow.
+
+### Example: Update customer status after payment
+
+Suppose you have:
+
+- Deals module.
+- Customers module.
+- Deal Payment Status field.
+- Customer Status field.
+
+You want the customer's status to become Active when a related deal is marked as Paid.
+
+A data flow might look like this:
+
+| Setting | Configuration |
+| :-- | :-- |
+| Source module | Deals |
+| Source field | Payment Status |
+| Trigger condition | Value becomes Paid |
+| Destination module | Customers |
+| Destination field | Customer Status |
+| New value | Active |
+
+The expected result:
+
+```text
+Deal Payment Status = Paid
+              |
+              v
+Check connected Customer record
+              |
+              v
+Update Customer Status = Active
+```
+
+### What to check before enabling a data flow
+
+Every data flow should have a clear definition.
+
+Check:
+
+1. Source: Which record and field provide the value?
+2. Destination: Which record and field receive the update?
+3. Trigger: What event starts the update?
+4. Condition: When should the update happen?
+5. Mapping: What value should be written?
+6. Update behavior: Should existing values be replaced?
+7. Empty values: What happens when the source is blank?
+8. Conflicts: What happens if another rule updates the same field?
+
+Also check for circular updates, where changing one field triggers another update that eventually changes the original field again.
+
+Test every important data flow with sample records before using it with live business data.
+
+**Your result:** Related fields behave according to the rules you have configured.
+
+## 9. Create forms and views
+
+Your team needs simple ways to enter and find information.
+
+Forms and views help with this.
+
+### Forms
+
+Forms provide a structured way to create or update records.
+
+For example, a lead form could include:
+
+- Full Name
+- Email
+- Phone
+- Company
+- Lead Source
+- Lead Status
+
+Keep forms focused on the information users actually need.
+
+Use required fields only when the information is necessary to complete the task.
+
+### Views
+
+Views let you display the same records in different ways.
+
+Common examples include:
+
+| View | Best used for |
+| :-- | :-- |
+| Table | Viewing and editing structured data |
+| Board | Tracking records through different stages |
+| List | Reviewing a simple collection of records |
+| Calendar | Viewing date-based activities |
+
+Available view types depend on your workspace configuration.
+
+### Create useful filtered views
+
+For example, your sales team might create:
+
+- New Leads
+- My Leads
+- Leads Requiring Follow-up
+- Open Deals
+- Won Deals
+- Lost Deals
+
+Use filters and sorting to help people focus on the records relevant to their work.
+
+## 10. Work with Genius
+
+Genius is your AI assistant inside Zedue.
+
+You can use it to understand your CRM, ask questions, analyze information, and request changes.
+
+You do not need to memorize commands or write technical instructions.
+
+Explain what you need in normal language.
+
+### Ask questions
+
+Use Genius to find information and understand your business.
+
+Example:
+
+```text
+Show me all leads that have not been contacted.
+```
+
+```text
+How many deals are currently open?
+```
+
+```text
+Which companies have the highest total deal value?
+```
+
+### Understand your data
+
+Ask Genius to explain your CRM structure.
+
+```text
+Explain how my Leads, Contacts, Companies,
+and Deals modules are connected.
+
+Show me which relationships and data flows
+are configured between them.
+```
+
+### Analyze your business
+
+You can ask questions about your CRM data.
+
+```text
+Analyze my sales performance for this month.
+
+Show me new leads, open deals, won deals,
+and total revenue.
+
+Explain the main changes compared with
+the previous month.
+```
+
+### Improve your CRM
+
+Ask Genius to review your configuration and recommend improvements.
+
+```text
+Review my Leads module.
+
+Identify missing fields and suggest improvements
+for tracking lead sources and follow-up activities.
+
+Do not make any changes yet.
+```
+
+### Request changes
+
+You can ask Genius to configure supported CRM features.
+
+```text
+Add a Customer Priority field to my Contacts module.
+
+Use a selection field with Low, Medium, and High values.
+
+Show me the proposed change before applying it.
+```
+
+### Understand the difference between conversation and changes
+
+You can discuss ideas, ask questions, or request explanations without changing your CRM.
+
+When you request an actual configuration change, review the proposed action before approving it.
+
+Use Discuss Only when you want to prevent changes and keep the interaction focused on conversation.
+
+Genius should help you understand what will change before you approve an action.
+
+**Your result:** You can use Genius to work with your CRM without needing to learn a separate technical command language.
+
+## 11. Build dashboards and reports
+
+Dashboards bring important business information together.
+
+They help you understand your performance without checking every record individually.
+
+For a sales CRM, you might create a dashboard containing:
+
+| Metric | What it shows |
+| :-- | :-- |
+| Total Leads | All leads in your CRM |
+| New Leads | Leads created during a selected period |
+| Open Deals | Deals that have not been completed |
+| Won Deals | Successfully closed deals |
+| Lost Deals | Deals that were not won |
+| Total Deal Value | Combined value of selected deals |
+| Revenue | Revenue based on your configured financial data |
+| Team Performance | Results grouped by team member |
+
+### Build your first dashboard
+
+1. Open your dashboard area.
+2. Create a dashboard.
+3. Give it a clear name, such as Sales Overview.
+4. Add the metrics and charts you need.
+5. Select the correct source modules and fields.
+6. Configure filters and date ranges.
+7. Review the results against your CRM records.
+
+Make sure that metrics use the correct definitions.
+
+For example, total deal value and actual revenue are not necessarily the same thing.
+
+Start with a few useful metrics and expand your dashboard as your reporting needs grow.
+
+## 12. Set up automations
+
+Automations help your team handle repeat tasks.
+
+A workflow generally contains three parts:
+
+**Trigger:** The event that starts the workflow.
+
+**Condition:** The rule that determines whether the workflow should continue.
+
+**Action:** What the workflow does when the conditions are met.
+
+### Example: Assign new leads automatically
+
+```text
+Trigger:
+A new lead is created.
+
+Condition:
+Lead Status = New.
+
+Action:
+Assign the lead to the sales team.
+
+Additional Action:
+Create a follow-up task.
+```
+
+### Other automation examples
+
+- Create a task when a deal moves to a new stage.
+- Assign leads based on their source.
+- Update a status when a condition is met.
+- Notify a team member about an important change.
+- Create a reminder for an upcoming follow-up.
+
+### Test before enabling
+
+Before turning on an automation:
+
+1. Review the trigger.
+2. Check all conditions.
+3. Review every action.
+4. Confirm which records can be updated.
+5. Test the workflow using sample data.
+6. Check that it does not create duplicate tasks or repeated updates.
+7. Enable it only after verifying the results.
+
+Be especially careful with automations that send external messages, update many records, or change customer information.
+
+## 13. Invite and manage your team
+
+Once your CRM is ready, bring your team into the workspace.
+
+Add members according to the roles they perform.
+
+For example:
+
+| Team role | Typical responsibility |
+| :-- | :-- |
+| Sales Representative | Manage leads and deals |
+| Sales Manager | Review team activities and sales performance |
+| Marketing Manager | Manage campaigns and lead sources |
+| Administrator | Manage workspace configuration |
+
+Use the available permission settings to control what each member can access.
+
+Review permissions carefully.
+
+Not every team member needs administrative access to every module, setting, or business record.
+
+Review team membership when someone joins, changes responsibilities, or leaves your organization.
+
+## 14. Connect external applications
+
+Integrations connect Zedue with other applications used by your business.
+
+Open the integrations area to see the applications available in your workspace.
+
+The connection process generally involves:
+
+1. Selecting an application.
+2. Starting its authorization process.
+3. Signing in to the external application, when required.
+4. Reviewing requested permissions.
+5. Approving the connection.
+6. Testing that information can move correctly between the applications.
+
+Only grant the permissions needed for the intended workflow.
+
+Available integrations and their features may depend on your workspace configuration and plan.
+
+## 15. Keep your workspace organized
+
+A well-organized CRM is easier to maintain as your business grows.
+
+Follow these practices:
+
+- Use clear module and field names.
+- Avoid duplicate fields and unnecessary modules.
+- Keep records accurate.
+- Review duplicate and outdated information.
+- Connect related records instead of repeatedly copying the same information.
+- Test data flows after changing their rules.
+- Review automations regularly.
+- Give team members appropriate access.
+- Check dashboards against your actual CRM data.
+
+Make small improvements as your business processes change.
+
+## 16. Your first-day checklist
+
+Use this checklist to confirm that your workspace is ready for everyday use.
+
+### Account and workspace
+
+- Created or accessed your Zedue account.
+- Created or joined a workspace.
+- Reviewed basic workspace settings.
+- Invited team members, if required.
+
+### CRM setup
+
+- Opened Genius.
+- Created your first CRM.
+- Reviewed and approved the proposed configuration.
+- Checked modules and fields.
+- Verified record relationships.
+
+### Data management
+
+- Added sample records.
+- Verified field values.
+- Checked imported data, if applicable.
+- Tested field-level data flows.
+- Created useful forms and views.
+
+### Business operations
+
+- Created your first dashboard.
+- Reviewed important reports.
+- Tested configured automations.
+- Checked team permissions.
+- Reviewed available integrations.
+
+## 17. What to learn next
+
+You now have the foundation to start using Zedue.
+
+You do not need to master every feature before managing your first records.
+
+Continue with the areas that matter most to your business:
+
+| Documentation area | What you will learn |
+| :-- | :-- |
+| CRM Builder | Create and customize modules, fields, and records |
+| Data Management | Add, import, organize, and maintain business data |
+| Relationships | Connect records across modules |
+| Data Flows | Configure field-level data updates and dependencies |
+| Forms and Views | Build forms and organize how records are displayed |
+| Genius | Work with your AI assistant and request CRM changes |
+| Dashboards | Monitor performance and build reports |
+| Automations | Configure triggers, conditions, and actions |
+| Integrations | Connect external applications |
+| Workspace Management | Manage members, roles, and permissions |
+
+Start with one important business process. Make sure it works correctly, then expand your CRM as your needs grow.
 
 ---
 
-##  **Design Philosophy**
-
-SkieShare is crafted around three core principles:
-
-1. **Simplicity** — No clutter, just clarity. Every click matters.
-2. **Security** — Privacy-first architecture with advanced encryption protocols.
-3. **Intelligence** — Built-in automation and AI tools to keep your files organized and your data safe.
-
-Its **minimalist black-and-white aesthetic**, subtle motion effects, and next-level UI widgets create an experience that feels both professional and futuristic.
-
----
-
-##  **How It Works**
-
-1. **Upload your files** via drag & drop or quick-select.
-2. **AI organizes and classifies** them automatically.
-3. **Share** with a secure, encrypted link.
-4. **Track activity** with live stats, visual analytics, and smart alerts.
-
-Everything is processed through **SkieShare’s AI Engine**, ensuring speed, transparency, and integrity.
-
----
-
-## ? **Why SkieShare**
-
-Unlike typical file storage apps, **SkieShare** doesn’t just store your data —\
-it **understands**, **protects**, and **optimizes** it.
-
-It’s the perfect balance of **security, intelligence, and design**, built for teams who want full control of their digital workspace.
-
----
-
-## - **Next Steps**
-
-- [Quick Start →](#) Get up and running in 2 minutes
-- [Dashboard Overview →](#) Learn how widgets power your insights
-- [Security Docs →](#) Understand encryption, access, and permissions
-- [API Reference →](#) Automate SkieShare with REST or JS SDK
-
-Empowering our users.
-
-<Columns cols={2}>
-  <Card title="Edit locally" icon="pen-to-square" href="/development">
-    Edit your docs locally and preview them in real time.
-  </Card>
-  <Card title="Customize your site" icon="palette" href="/essentials/settings">
-    Customize the design and colors of your site to match your brand.
-  </Card>
-  <Card title="Set up navigation" icon="map" href="/essentials/navigation">
-    Organize your docs to help users find what they need and succeed with your product.
-  </Card>
-  <Card title="API documentation" icon="terminal" href="/api-reference/introduction">
-    Auto-generate API documentation from OpenAPI specifications.
-  </Card>
-</Columns>
-
-## More Provacy . More Control . More Enhanced 
+**Welcome to Zedue. Your workspace is ready for what comes next.**
